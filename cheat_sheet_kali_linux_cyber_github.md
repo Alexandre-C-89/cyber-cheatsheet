@@ -119,3 +119,30 @@ kill -9 PID                             # Forcer l'arrêt d'un processus via son
 * **Lier dans Obsidian :**
   * `[[Réseau - Reconnaissance Nmap]]`
   * `[[Linux - Élévation de privilèges (GTFOBins)]]`
+    
+    
+## Enchaîner les commandes (pipes, redirections & filtres)
+
+```bash
+# Pipe : envoyer la sortie d'une commande dans la suivante
+cat access.log | grep 404 | wc -l
+
+# Redirection : > écrase le fichier, >> ajoute à la fin (à privilégier)
+echo "note" >> notes.txt
+
+# Chaînage conditionnel
+cmd1 && cmd2        # Lance cmd2 uniquement si cmd1 réussit
+cmd1 || cmd2        # Lance cmd2 uniquement si cmd1 échoue
+cmd1 ; cmd2         # Enchaîne sans tenir compte du succès
+
+# Nettoyage et extraction
+sort -u domains.txt                    # Trie et dédoublonne
+cut -d: -f1 /etc/passwd                 # Extrait le 1er champ (séparateur ":")
+tee users.txt                           # Écrit dans le fichier ET à l'écran
+
+# Exemple réel : comptes avec shell de connexion -> liste propre + fichier
+grep "sh$" /etc/passwd | cut -d: -f1 | sort -u | tee users.txt
+```
+
+
+

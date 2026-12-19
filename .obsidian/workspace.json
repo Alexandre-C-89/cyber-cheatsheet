@@ -185,9 +185,13 @@
       "daily-notes:Ouvrir la note quotidienne": false,
       "templates:Insérer le modèle": false,
       "command-palette:Ouvrir la palette de commandes": false,
-      "bases:Créer une nouvelle base": false
+      "bases:Créer une nouvelle base": false,
+      "obsidian-git:Open Git source control": false
     }
   },
   "active": "d7a3f544835463c8",
-  "lastOpenFiles": []
+  "lastOpenFiles": [
+    "Pasted image 20261219234146.png",
+    "Pasted image 20261219234138.png"
+  ]
 }
