@@ -9,8 +9,6 @@ updated: 2026-12-19
 
 > **Rappel clé :** Il n'existe pas de « langage de commandes Kali ». Ce sont des commandes Linux standard (Debian/Ubuntu) accompagnées d'outils de sécurité. Une fois maîtrisées, elles fonctionnent aussi bien sur ta VM Kali que sur n'importe quel serveur cible lors d'un CTF ou d'un pentest.
 
----
-
 ## 1. Premiers réflexes & réglages par défaut de Kali
 
 * **Utilisateur non-root :** Par défaut, tu es `kali` (mot de passe `kali`). Utilise `sudo` pour les actions privilégiées.
